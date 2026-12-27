@@ -9,4 +9,3 @@
 ../vendor/oplus/sensor/kernel/qcom
 ../vendor/oplus/kernel/cpu/thermal
 ../vendor/oplus/hardware/radio/kernel
-../vendor/oplus/kernel/device_info/pogo_keyboard
